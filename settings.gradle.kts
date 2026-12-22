@@ -20,6 +20,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Zadur"
+rootProject.name = "AndZadur"
 include(":zadur-core")
 include(":app")

@@ -684,7 +684,7 @@ fun ServerSheetDialog(vm: ZadurViewModel, task: ServerTask, onDismiss: () -> Uni
             )
             if (isSsh) {
                 Text(
-                    "Auf Android nutzt Zadur HTTPS mit Name und Zugriffstoken.",
+                    "AndZadur nutzt HTTPS mit Name und Zugriffstoken.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.error
                 )
@@ -998,9 +998,9 @@ fun SettingsSheet(
             HorizontalDivider()
 
             // About & Protocol Log
-            Text("Über Zadur für Android", style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.primary)
+            Text("Über AndZadur", style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.primary)
             Text(
-                "Freie Software unter GNU GPLv3. Kompatibel mit Zadur für macOS, iPad/iPhone und Windows (.crea / .stet).\nEnthält CodeMirror 6 (MIT), Eclipse JGit (EDL), SnakeYAML (Apache-2.0), BouncyCastle (MIT) und CommonMark (BSD-2).",
+                "Freie Software unter GNU GPLv3. Kompatibel mit Zadur für macOS, iPad/iPhone und WinZadur (.crea / .stet).\nEnthält CodeMirror 6 (MIT), Eclipse JGit (EDL), SnakeYAML (Apache-2.0), BouncyCastle (MIT) und CommonMark (BSD-2).",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )

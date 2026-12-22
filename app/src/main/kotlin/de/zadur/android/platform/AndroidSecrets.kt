@@ -66,7 +66,7 @@ class AndroidSecrets(context: Context) {
             fresh
         }
         val model = Build.MODEL?.trim()?.takeIf { it.isNotEmpty() } ?: "Android"
-        return SshSigner(seed, "Zadur – Signatur – $model")
+        return SshSigner(seed, "AndZadur – Signatur – $model")
     }
 
     fun hasSigner(): Boolean = prefs.getString(KEY_ED25519_SEED, null) != null

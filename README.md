@@ -1,8 +1,8 @@
-# Zadur für Android
+# AndZadur
 
-Ein natives Android-Schreibprogramm für lange Texte (Romane, Sachbücher, Manuskripte) mit vollständigem, verzweigbarem Verlauf, Experimenten, Meilensteinen, Wiki, Zeitleiste, Schreibstatistik, Feedback-Postfach, Ed25519-Signatur, RFC-3161-Zeitstempeln, Backups und eigenständigem Export – portiert aus dem offenen [Zadur / Stet](https://github.com/BooneyNoobington/stet)-Projekt.
+**AndZadur** ist die native Android-Ausgabe von [Zadur / Stet](https://github.com/BooneyNoobington/stet) – ein Schreibprogramm für lange Texte (Romane, Sachbücher, Manuskripte) mit vollständigem, verzweigbarem Verlauf, Experimenten, Meilensteinen, Wiki, Zeitleiste, Schreibstatistik, Feedback-Postfach, Ed25519-Signatur, RFC-3161-Zeitstempeln, Backups und eigenständigem Export.
 
-## Highlights der Android-Portierung
+## Highlights von AndZadur
 
 - **Natives Material 3 & adaptives Smartphone-/Tablet-Layout (Kotlin & Jetpack Compose)**:
   - Warmes literarisches Papier-Design (Hell-, Dunkel- und Systemmodus) passend zum Zadur-Editor.
@@ -12,7 +12,7 @@ Ein natives Android-Schreibprogramm für lange Texte (Romane, Sachbücher, Manus
   - Typografische Anführungszeichen (`»…«`, `„…“`, `“…”`), Live-Preview, CriticMarkup-Kommentare & TODOs, Wiki-Unterstreichungen und Schreibmaschinen-/Fokus-Unterstützung.
   - Native Material-3-Formatierungs- & Rechtschreibleiste direkt über der Tastatur (*Kursiv*, *Fett*, *Zitat*, *Kommentar* / lang drücken für *TODO*, Wiki-Schnellzugriff bzw. *Ins Wiki*, Wortvorschläge).
 - **Vollständige Git-Historie auf dem Gerät (Eclipse JGit)**:
-  - Volle `.crea`- und `.stet`-Kompatibilität mit Zadur für macOS, iPad/iPhone und Windows (UTF-8-Markdown mit LF, `manuscript.yaml` inklusive unbekannter Schlüssel, `Crea-` & `Stet-` Trailer, `refs/crea/snapshots/*`, `refs/notes/crea-stamps`).
+  - Volle `.crea`- und `.stet`-Kompatibilität mit Zadur für macOS, iPad/iPhone und WinZadur (UTF-8-Markdown mit LF, `manuscript.yaml` inklusive unbekannter Schlüssel, `Crea-` & `Stet-` Trailer, `refs/crea/snapshots/*`, `refs/notes/crea-stamps`).
   - **HTTPS-Abgleich mit TOFU-Zertifikatsprüfung**: Funktioniert mit Gitea, GitHub, GitLab und selbstgehosteten Servern (inkl. selbstsignierter Zertifikate); Zugangsdaten verschlüsselt im Android Keystore (`EncryptedSharedPreferences`).
   - **Stilles Abgleichen & 3-Wege-Zusammenführung im Speicher**: Bei Konflikten klärt die Konfliktansicht stelle für stelle (*Dieses Gerät*, *Server*, *Beide behalten*, *Selbst formulieren*), ohne die Dateien vorher anzufassen.
 - **Alles für lange Texte an Bord**:
