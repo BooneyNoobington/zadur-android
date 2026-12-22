@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="exports" path="exports/" />
+    <cache-path name="proofs" path="proofs/" />
+    <files-path name="backups" path="backups/" />
+    <files-path name="books" path="books/" />
+</paths>
